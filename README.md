@@ -1,5 +1,5 @@
 <h1 align="center">Hello! 👋, I'm Alissa Guo!</h1>
-<h3 align="center">I'm a 3rd year 💻 Computer Science student @ UBC, with intended minor in Data Science 😊</h3>
+<h3 align="center">I'm a final year 💻 Computer Science student @ UBC 😊</h3>
 
 
 - 🔭 I’m currently working on [Wastelanders,](https://github.com/anjx123/Wastelanders) a 2D RPG game based in an apocalyptic future ravaged by climate change
