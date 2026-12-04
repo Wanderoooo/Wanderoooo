@@ -1,5 +1,5 @@
-<h1 align="center">Hello! 👋, I'm Alissa Guo!</h1>
-<h3 align="center">I'm a final year 💻 Computer Science student @ UBC 😊</h3>
+<h1 align="center">Hello!, I'm Alissa!</h1>
+<h3 align="center">I'm a final year 💻 Computer Science student @ UBC</h3>
 
 - I’m currently working on system research: distributed power attribution in microservices with a focus on GPU
 
