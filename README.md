@@ -8,7 +8,3 @@
 - 📫 Reach me at [guoalissa@gmail.com](guoalissa@gmail.com)
 
 - 💬 Let's connect on [LinkedIn](https://www.linkedin.com/in/alissa-guo/)!
-
-- 📄 Know about my [experiences](http://bit.ly/alissaresume)
-
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=wanderoooo&show_icons=true&locale=en&layout=compact" alt="wanderoooo" /></p>
